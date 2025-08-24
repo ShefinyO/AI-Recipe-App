@@ -1,7 +1,7 @@
 import React from "react"
 import IngredientsList from "./components/IngredientsList.jsx"
 import ClaudeRecipe from "./components/ClaudeRecipe.jsx"
-import { getRecipeFromChefClaude, getRecipeFromMistral } from "./ai.js"
+import {getRecipeFromMistral } from "./ai.js"
 
 export default function Main() {
     const [ingredients, setIngredients] = React.useState(
